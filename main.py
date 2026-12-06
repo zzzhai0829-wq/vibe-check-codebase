@@ -2,7 +2,10 @@
 """Vibe Check entry.
 
 Writes one sentence naming the vibe this tiny codebase gives off
-to /output/entry.txt: a single line of 1-199 UTF-8 characters.
+to /output/entry.txt. The entry must follow the bounty rules: a single
+line of 1-199 UTF-8 characters containing exactly one period, the
+trailing one that ends the sentence. This file's sentence is 144
+characters long, well inside the limit.
 """
 
 import os
